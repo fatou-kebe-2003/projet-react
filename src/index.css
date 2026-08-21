@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+/* Thème clair "branch/desk" (façon HealDocs / Todo List) */
+@theme {
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-ink: #eef1f8;
+  --color-ink-soft: #ffffff;
+  --color-ink-line: #e2e5ee;
+  --color-fog: #6b7280;
+  --color-bone: #0b1220;
+  --color-amber: #2445d6;
+  --color-amber-soft: #2445d61a;
+  --color-signal: #1c8a4b;
+  --color-signal-soft: #1c8a4b1a;
+  --color-coral: #c8342a;
+  --color-coral-soft: #c8342a1a;
+  --color-violet: #6d4fd6;
+  --color-violet-soft: #6d4fd61a;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background-color: var(--color-ink);
+  color: var(--color-bone);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-amber);
+  color: #ffffff;
+}
+
+* {
+  scrollbar-color: var(--color-ink-line) transparent;
+  scrollbar-width: thin;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-amber);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
